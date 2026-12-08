@@ -1,0 +1,10 @@
+Tile volume,Acquisitions kept,Volume (TB),Days @ fixed median,"Cost NGN (median plan), millions"
+Tile 0.6 GB,30% of acquisitions,1.62,4.3,0.51
+Tile 0.6 GB,60% of acquisitions,3.23,8.7,1.03
+Tile 0.6 GB,All acquisitions,5.39,14.5,1.71
+Tile 0.8 GB (ESA nominal),30% of acquisitions,2.15,5.8,0.68
+Tile 0.8 GB (ESA nominal),60% of acquisitions,4.31,11.6,1.37
+Tile 0.8 GB (ESA nominal),All acquisitions,7.18,19.3,2.28
+Tile 1.0 GB,30% of acquisitions,2.69,7.2,0.85
+Tile 1.0 GB,60% of acquisitions,5.39,14.5,1.71
+Tile 1.0 GB,All acquisitions,8.98,24.1,2.85

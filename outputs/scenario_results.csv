@@ -1,0 +1,5 @@
+Scenario,Volume (GB),"Hours @ Mobile median, 26 Mbit/s","Time @ Mobile median, 26 Mbit/s","Hours @ Fixed median, 34.5 Mbit/s","Time @ Fixed median, 34.5 Mbit/s","Hours @ Business fibre, 100 Mbit/s","Time @ Business fibre, 100 Mbit/s","Hours @ Campus / NREN, 1 Gbit/s","Time @ Campus / NREN, 1 Gbit/s",Cost NGN (median plan),Cost NGN (1 GB bundles),Min-wage months (median plan),Min-wage months (1 GB bundles)
+"A. National archive, one year",7183.2,608.797356,25.4 days,463.088676,19.3 days,159.626667,6.7 days,15.962667,16.0 h,2279948,4579290,32.57,65.42
+"B. Benue State, one rainy season",176.64,14.97076,15.0 h,11.38768,11.4 h,3.925333,3.9 h,0.392533,24 min,56066,112608,0.8,1.61
+"C. Benue State, three clear dates",14.4,1.220442,1.2 h,0.928343,56 min,0.32,19 min,0.032,2 min,4571,9180,0.07,0.13
+"D. Benue State, cloud-side analysis",0.63,0.05343,3 min,0.040642,2 min,0.014009,50 s,0.001401,5 s,200,402,0.0,0.01
