@@ -1,0 +1,8 @@
+# Boundary files are downloaded by src/get_data.py, not stored in the repo
+data/*.geojson
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/

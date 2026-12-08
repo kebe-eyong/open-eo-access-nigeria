@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or its outputs, please cite the preprint it accompanies."
+title: "open-eo-access-nigeria: Sentinel-2 access-cost model for Nigeria"
+version: 1.0.0
+date-released: 2026-12-07
+license: MIT
+authors:
+  - family-names: Eyong
+    given-names: Kebe
+# Add your ORCID iD and the GitHub URL once you have them, for example:
+#    orcid: "https://orcid.org/0000-0000-0000-0000"
+# repository-code: "https://github.com/<your-username>/open-eo-access-nigeria"
+keywords:
+  - Earth observation
+  - open data policy
+  - Sentinel-2
+  - Copernicus
+  - Nigeria
+  - Africa
+preferred-citation:
+  type: article
+  title: "Free Data, Costly Access: Rethinking Open Earth Observation Data Policy for Africa, with Evidence from Nigeria"
+  authors:
+    - family-names: Eyong
+      given-names: Kebe
+  year: 2026
+  status: preprint

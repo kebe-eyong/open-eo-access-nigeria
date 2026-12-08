@@ -1,0 +1,7 @@
+geopandas>=1.0
+shapely>=2.0
+pyproj>=3.6
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+mgrs>=1.4
